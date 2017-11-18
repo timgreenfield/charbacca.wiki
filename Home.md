@@ -20,7 +20,9 @@ Easily browse and search for any character in any font. View Unicode information
 
 ## Shout outs
 Concept, design and development: [Tim Greenfield](http://twitter.com/timgreenfield)
+
 Dynamic access to font and glyph info: [SharpDX](http://sharpdx.org) and [DirectWrite](http://msdn.microsoft.com/en-us/library/windows/desktop/dd368038(v=vs.85).aspx)
+
 Unicode Data provided by: [The Unicode Consortium](http://www.unicode.org/)
 
 We hope you enjoy this tool and *don't forget to review the app in the store!*
