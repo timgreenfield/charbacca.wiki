@@ -4,7 +4,7 @@ The Character Map tool that comes with Windows is an incredibly useful tool but 
 
 ## [COMING SOON: Download from the Windows Store now](http://apps.microsoft.com/windows/app/character-map-by-vertigo/32502afd-89cf-4afa-ab64-04fe49dc0bd1)
 
-[[https://github.com/timgreenfield/charbacca/blob/master/submission/screenshot1.png|alt=screenshot]]
+[[https://github.com/timgreenfield/charbacca/blob/master/Submission/screenshot1.png|alt=screenshot]]
 
 Easily browse and search for any character in any font. View Unicode information about characters, copy them to the clipboard and even save them as transparent images. Charbacca was made with software developers and designers in mind and offers easy access to the common features we in the industry need at our fingertips.
 
